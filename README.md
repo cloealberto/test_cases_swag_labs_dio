@@ -32,14 +32,6 @@ O objetivo é validar funcionalidades críticas da aplicação Swag Labs, utiliz
 
 ---
 
-## 🚀 Próximos Passos
-
-- Automatizar os testes com ferramentas como **Selenium** ou **Playwright**
-- Criar um pipeline de CI/CD para execução contínua
-- Adicionar métricas de cobertura e relatórios de execução
-
----
-
 ## 👩‍💻 Autor
 
 **Cloe Alberto**  
